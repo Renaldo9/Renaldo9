@@ -1,15 +1,16 @@
 ## Hi, I'm Renaldo!
 
 Welcome to my GitHub! I'm a passionate Full-Stack Junior Software Developer who enjoys building dynamic and impactful applications. I am currently working at TOPPAN Security working on elections systems.
----
 
-## 🛠️ Tech Stack
+I currently work at TOPPAN Security creating cross-platform systems that can run a countries elections, making android and desktop applications with flutter, and websites with Nextjs. I also work with physical hardware such as fingerprint scanners, iris scanners, card printers and cameras. Please feel free to email me for opportunities
+
+## Tech Stack
 
 **Languages:**  
 JavaScript, TypeScript, HTML, CSS, Java, C#, Python, Flutter
 
 **Frameworks & Tools:**  
-Node.js, Express, React, Tailwind CSS, Git, .NET, Bitbucket, Jira
+Node.js, Express, React, Tailwind CSS, Git, .NET, Bitbucket, Jira, Nextjs
 
 **Databases:**  
 MongoDB, MongoDB Atlas, PostgreSQL, MSSQL
